@@ -66,7 +66,7 @@
         - title: "Stay"
           collab: "Lyrics by Alex"
           sample: "Samples Imogen Heap"
-          file: /assets/audio/stay.mp3   # full song (original)
+          file: /assets/audio/stay.mp3   # full song (vocal version)
           length: "1:30"
           lyrics: |
             baby stay
@@ -124,6 +124,9 @@
         - title: "Worlds Away"
           inspired: "Inspired by Dabin"
           file: /assets/audio/worlds-away.mp3   # 1:00 preview (2:17–3:17, 2s fades)
+          length: "1:00"
+        - title: "+db"
+          file: /assets/audio/plus-db.mp3   # 1:00 preview (1:14–2:14, 2s fades)
           length: "1:00"
     - name: "Experimental Hip-Hop"
       tracks:
